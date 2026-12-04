@@ -6,6 +6,7 @@ import (
 	"path/filepath"
 	"strings"
 	"testing"
+	"webtyp.com/disk"
 
 	"webtyp.com/chart/bar"
 	"webtyp.com/chart/line"
@@ -32,12 +33,12 @@ func TestCharts(t *testing.T) {
 	fontDir := getFontDir(t)
 
 	d := font.Declare("Roboto", fontDir)
-	tf, err := pdf.LoadDeclared(d)
+	tf, err := pdf.LoadDeclared(d, disk.Files{})
 	if err != nil {
 		t.Fatalf("loading typeface: %v", err)
 	}
 
-	doc := pdf.NewDocument(tf)
+	doc := pdf.NewDocument(tf, disk.Files{})
 	doc.AddPage()
 
 	doc.SetDrawingFont("B", 16)
