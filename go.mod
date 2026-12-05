@@ -4,7 +4,7 @@ go 1.26.8
 
 require (
 	webtyp.com/color v0.1.2
-	webtyp.com/disk v0.1.0
+	webtyp.com/disk v0.1.3
 	webtyp.com/fmt v1.0.3
 	webtyp.com/font v0.0.5
 	webtyp.com/pdf v0.1.51
