@@ -17,7 +17,7 @@ require (
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/js v0.1.11 // indirect
 	webtyp.com/json v0.5.40 // indirect
-	webtyp.com/model v0.2.30 // indirect
+	webtyp.com/model v0.2.31 // indirect
 	webtyp.com/time v0.6.8 // indirect
 	webtyp.com/unixid v0.3.1 // indirect
 )
