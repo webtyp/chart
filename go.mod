@@ -1,18 +1,19 @@
 module webtyp.com/chart
 
-go 1.26.8
+go 1.27.4
 
 require (
 	webtyp.com/color v0.1.2
 	webtyp.com/disk v0.1.3
-	webtyp.com/fmt v1.0.3
+	webtyp.com/fmt v1.0.5
 	webtyp.com/font v0.0.5
-	webtyp.com/pdf v0.1.51
+	webtyp.com/pdf v0.1.56
 )
 
 require (
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/context v0.0.23 // indirect
+	webtyp.com/document v0.0.2 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/js v0.1.11 // indirect
