@@ -20,5 +20,5 @@ require (
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/model v0.2.33 // indirect
 	webtyp.com/time v0.6.8 // indirect
-	webtyp.com/unixid v0.3.1 // indirect
+	webtyp.com/unixid v0.3.6 // indirect
 )
