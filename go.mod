@@ -13,7 +13,7 @@ require (
 require (
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/context v0.0.23 // indirect
-	webtyp.com/document v0.0.2 // indirect
+	webtyp.com/document v0.0.3 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/js v0.1.12 // indirect
