@@ -6,7 +6,7 @@ require (
 	webtyp.com/color v0.1.2
 	webtyp.com/disk v0.1.3
 	webtyp.com/fmt v1.0.5
-	webtyp.com/font v0.0.5
+	webtyp.com/font v0.0.7
 	webtyp.com/pdf v0.1.58
 )
 
