@@ -11,7 +11,7 @@ require (
 )
 
 require (
-	webtyp.com/calendar v0.1.0 // indirect
+	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
 	webtyp.com/document v0.0.5 // indirect
@@ -24,5 +24,5 @@ require (
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/model v0.2.35 // indirect
 	webtyp.com/time v0.6.8 // indirect
-	webtyp.com/unixid v0.3.6 // indirect
+	webtyp.com/unixid v0.3.7 // indirect
 )
