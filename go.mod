@@ -7,7 +7,7 @@ require (
 	webtyp.com/disk v0.1.3
 	webtyp.com/fmt v1.0.5
 	webtyp.com/font v0.0.8
-	webtyp.com/pdf v0.1.60
+	webtyp.com/pdf v0.1.62
 )
 
 require (
@@ -19,7 +19,7 @@ require (
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/input v0.2.20 // indirect
-	webtyp.com/js v0.1.13 // indirect
+	webtyp.com/js v0.1.14 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/model v0.2.36 // indirect
