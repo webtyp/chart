@@ -23,6 +23,6 @@ require (
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/model v0.2.36 // indirect
-	webtyp.com/time v0.6.8 // indirect
-	webtyp.com/unixid v0.3.7 // indirect
+	webtyp.com/time v0.6.9 // indirect
+	webtyp.com/unixid v0.3.8 // indirect
 )
