@@ -3,7 +3,7 @@ module webtyp.com/chart
 go 1.27.4
 
 require (
-	webtyp.com/color v0.1.22
+	webtyp.com/color v0.1.23
 	webtyp.com/disk v0.1.3
 	webtyp.com/fmt v1.0.5
 	webtyp.com/font v0.0.8
@@ -13,7 +13,7 @@ require (
 require (
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/context v0.0.23 // indirect
-	webtyp.com/country v0.0.7 // indirect
+	webtyp.com/country v0.0.8 // indirect
 	webtyp.com/document v0.0.6 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/files v0.0.4 // indirect
@@ -21,7 +21,7 @@ require (
 	webtyp.com/input v0.2.20 // indirect
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/json v0.5.40 // indirect
-	webtyp.com/lang v0.1.27 // indirect
+	webtyp.com/lang v0.1.28 // indirect
 	webtyp.com/model v0.2.38 // indirect
 	webtyp.com/time v0.6.10 // indirect
 	webtyp.com/unixid v0.3.9 // indirect
