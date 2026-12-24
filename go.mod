@@ -3,9 +3,9 @@ module webtyp.com/chart
 go 1.27.4
 
 require (
-	webtyp.com/color v0.1.24
+	webtyp.com/color v0.1.25
 	webtyp.com/disk v0.1.3
-	webtyp.com/fmt v1.0.5
+	webtyp.com/fmt v1.0.6
 	webtyp.com/font v0.0.8
 	webtyp.com/pdf v0.1.64
 )
@@ -18,7 +18,7 @@ require (
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
-	webtyp.com/input v0.2.20 // indirect
+	webtyp.com/input v0.2.23 // indirect
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/lang v0.1.29 // indirect
